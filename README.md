@@ -1,5 +1,5 @@
 # shutto
-Just fine power menu. Made with Raylib in pure C. Works on Linux, MacOS, Windows.
+Just fine power menu. Made with Raylib in pure C. Works on Linux, MacOS, ~~Windows~~ (*soon?*).
 
 <img src=".github/assets/screenshot.png" alt="shutto screenshot">
 
