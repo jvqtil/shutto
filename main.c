@@ -5,14 +5,14 @@
 
 const char *keys[4] = {
   "S",
-  "D",
+  "P",
   "R",
   "L",
 };
 
 const char *labels[4] = {
   "Suspend",
-  "Shutdown",
+  "Poweroff",
   "Reboot",
   "Log Out"
 };
@@ -27,7 +27,7 @@ void suspend(void) {
 #endif
 }
 
-void shutdown(void) {
+void poweroff(void) {
 #ifdef __linux__
   if (system("systemctl poweroff") != 0)
     system("shutdown -h now");
@@ -94,7 +94,7 @@ int main(void) {
 
     switch (GetKeyPressed()) {
 	case KEY_S: suspend(); break;
-	case KEY_D: shutdown(); break;
+	case KEY_D: poweroff(); break;
 	case KEY_R: reboot(); break;
 	case KEY_L: logout(); break;
       };
@@ -127,7 +127,7 @@ int main(void) {
 	  suspend();
 	  break;
 	case 1:
-	  shutdown();
+	  poweroff();
 	  break;
 	case 2:
 	  reboot();
