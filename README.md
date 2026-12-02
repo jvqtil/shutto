@@ -10,6 +10,6 @@ Then `sudo make install`
 
 ## Usage
 `S` - suspend
-`D` - shutdown
+`P` - poweroff
 `R` - reboot
 `L` - logout
