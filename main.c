@@ -94,7 +94,7 @@ int main(void) {
 
     switch (GetKeyPressed()) {
 	case KEY_S: suspend(); break;
-	case KEY_D: poweroff(); break;
+	case KEY_P: poweroff(); break;
 	case KEY_R: reboot(); break;
 	case KEY_L: logout(); break;
       };
