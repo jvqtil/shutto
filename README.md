@@ -5,6 +5,7 @@ Just fine power menu. Made with Raylib in pure C. Works on Linux, MacOS, Windows
 
 ## Building
 Do `make` to build the `shutto` binary
+
 Then `sudo make install`
 
 ## Usage
