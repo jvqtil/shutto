@@ -93,11 +93,11 @@ int main(void) {
     }
 
     switch (GetKeyPressed()) {
-	case KEY_S: suspend(); break;
-	case KEY_P: poweroff(); break;
-	case KEY_R: reboot(); break;
-	case KEY_L: logout(); break;
-      };
+    case KEY_S: suspend(); CloseWindow(); break;
+    case KEY_P: poweroff(); CloseWindow(); break;
+    case KEY_R: reboot(); CloseWindow(); break;
+    case KEY_L: logout(); CloseWindow(); break;
+    }
 
     BeginDrawing();
     ClearBackground((Color){18, 18, 18, 255});
@@ -136,6 +136,8 @@ int main(void) {
 	  logout();
 	  break;
 	}
+
+	CloseWindow();
       }
     }
 
